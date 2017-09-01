@@ -43,3 +43,5 @@ boot のたびに呼び出してください. bashrcにでも書き込んどけ�
 あとUbunut14用のドライバで動きます. カーネルが4.4系列で一緒なんで無問題なんだろうなと推測.
 
 - 現状学内ネットにつながってません. なんでや
+原因見つかりました. 
+https://github.com/ryuichiueda/raspimouse_book_info/issues/1
