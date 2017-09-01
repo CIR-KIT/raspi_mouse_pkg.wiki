@@ -42,6 +42,6 @@ boot のたびに呼び出してください. bashrcにでも書き込んどけ�
 - うちのRaspi_Ubuntu は一応Ubuntu Serever 16.04.1 LTS　のarmhf版ですが, デバイス名は14相当の eth0 だの wlan0だのです.
 あとUbunut14用のドライバで動きます. カーネルが4.4系列で一緒なんで無問題なんだろうなと推測.
 
-- 現状学内ネットにつながってません. なんでや
+- ~現状学内ネットにつながってません. なんでや~
 原因見つかりました. 
 https://github.com/ryuichiueda/raspimouse_book_info/issues/1
