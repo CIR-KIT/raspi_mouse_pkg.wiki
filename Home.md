@@ -12,11 +12,13 @@ https://github.com/ryuichiueda/raspimouse_book_ubuntu_init/blob/master/after_os_
 にてパッチを当てます。(でもすぐにはつながらないはずですから, 下の設定をしないんとストレス死待ったなしです
 
 iwconfigを行い, wlan0/1が出現していれば勝ちです.
+そうでない場合, 現状使ってるethとの競合が考えられるので, オフライン作業に切り替えて,
+sudo ifdown eth0 などで対処し, wpa ないし Network-Managerとかの auto eth を無効化
 
 sudo vi /etc/systemd/system/network-online.target.wants/networking.service
 内部のタイムアウト設定を見直す(明らかに5minはかったるい)
 
-###パッチ後
+### パッチ後
 英語キーになれてないひとは日本語化
 105キーを選び日本語化
 
