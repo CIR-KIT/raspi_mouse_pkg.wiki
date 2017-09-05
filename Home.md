@@ -27,3 +27,5 @@ boot のたびに呼び出してください. bashrcにでも書き込んどけ�
 - ~現状学内ネットにつながってません. なんでや~
 原因見つかりました. 
 https://github.com/ryuichiueda/raspimouse_book_info/issues/1
+
+## [[ログ]]
